@@ -1,0 +1,6 @@
+services:
+  web:
+    image: 900125kevin/my-flask-app:v1 
+    ports:
+      - "80:5000"
+    restart: always

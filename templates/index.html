@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>home</title>
+</head>
+<body>
+    <h1>Bye Bye, World</h1>
+    <img id="cat_image" src="/static/images/sad_cat.jpg" width="300" height="250">
+    <div>
+    <button onclick="changeCatImage('cat_image')" type="button">
+        reverse
+    </button>
+
+    <script src="{{ url_for('static', filename='js/change.js') }}"></script>
+</body>
+</html>
